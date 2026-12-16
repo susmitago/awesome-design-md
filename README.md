@@ -57,7 +57,7 @@ It's just a markdown file. No Figma exports, no JSON schemas, no special tooling
 
 ## Request a DESIGN.md
 
-You can [request a DESIGN.md](https://getdesign.md/request) for specific website, including private requests delivered exclusively to you.
+Use the [public request form](.github/ISSUE_TEMPLATE/design-md-request.yml) to see what information to include for a website. For private delivery, [request a DESIGN.md](https://getdesign.md/request) directly. Keep confidential URLs out of public issues.
 
 
 
