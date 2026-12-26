@@ -15,7 +15,8 @@ If you notice issues with an existing file:
 3. Compare against the live site
 4. Fix incorrect hex values, missing tokens, or weak descriptions
 5. Update the `preview.html` and `preview-dark.html` if your changes affect displayed tokens
-6. Open a PR with before/after rationale
+6. Run `python3 scripts/check_front_matter.py` (needs PyYAML) if you touched the YAML front matter
+7. Open a PR with before/after rationale
 
 
 We cannot accept DESIGN.md pull requests to maintain the quality of the existing collection.
